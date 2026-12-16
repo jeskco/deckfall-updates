@@ -1,8 +1,8 @@
 {
  "base": 6,
- "content": 2,
- "size": 38795824,
- "sha256": "ae8bd77a7449b6f590b85156b0b1decf4d778214df87380204c161546678accf",
- "notes": "The water gun is now called WATER GUN. New in Settings: EDIT BUTTON LAYOUT (drag, resize and fade the touch buttons and the move stick) and CONTROLLER BUTTONS (remap every controller button).",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-6-2.pck"
+ "content": 3,
+ "size": 38797248,
+ "sha256": "75b3ba70c176ef1933f662e7de79979a3109c7c80ea2971a27cac7966b749ece",
+ "notes": "Aiming fix: in 3rd person the gun now sits on the right shoulder instead of going through the helmet, and the head leans onto the stock. In 1st person the body drops back while aiming so the arms stay out of the way (pistol held further out). New walk and run: hips sway and turn with each step, heel-to-toe footsteps, and the gun swings with your stride when sprinting.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-6-3.pck"
 }
