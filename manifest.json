@@ -1,8 +1,8 @@
 {
  "base": 6,
- "content": 3,
- "size": 38797248,
- "sha256": "75b3ba70c176ef1933f662e7de79979a3109c7c80ea2971a27cac7966b749ece",
- "notes": "Aiming fix: in 3rd person the gun now sits on the right shoulder instead of going through the helmet, and the head leans onto the stock. In 1st person the body drops back while aiming so the arms stay out of the way (pistol held further out). New walk and run: hips sway and turn with each step, heel-to-toe footsteps, and the gun swings with your stride when sprinting.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-6-3.pck"
+ "content": 4,
+ "size": 38808336,
+ "sha256": "d0e75fa9c12c6b9f0ee82c895d790c9dff586e1ef44346d59468cc245001381e",
+ "notes": "Clear 4K-style optics: the holo and red dot now use clean coated glass you can see straight through, with razor-sharp reticles. Polished menus: settings in tabs, drag anywhere to scroll (settings, loadout and credits), new toggles and rows, cleaner loadout.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-6-4.pck"
 }
