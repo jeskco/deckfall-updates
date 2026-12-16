@@ -1,8 +1,8 @@
 {
  "base": 6,
- "content": 7,
- "size": 38900880,
- "sha256": "f667020b726054f53685a0029785030ad72783af8bbed161037e6ee6059a7c1b",
- "notes": "Smaller buttons laid out like Call of Duty Mobile's default handheld layout, sized for the iPhone 14 screen. Your saved layout and button size are reset once so you get the new layout.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-6-7.pck"
+ "content": 8,
+ "size": 38909948,
+ "sha256": "2215e158e6444712ecff0bf88071bc43fbb7380144425ab14901a50848ddda22",
+ "notes": "Every gun now shares one sci-fi skin: white ceramic panels, graphite and gunmetal with glowing cyan accents, matching the soldier's armour, while keeping each model's own detail.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-6-8.pck"
 }
