@@ -1,8 +1,8 @@
 {
  "base": 6,
- "content": 10,
- "size": 268064,
- "sha256": "196bb6c6312b9a2bf6b5a2349dd0f1db3656c35ace127544cd77a6ccb1e90804",
- "notes": "Fixes the freezes during play (shaders are now prepared while loading, phone vibration limited during automatic fire) and makes updates much smaller.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-6-10.pck"
+ "content": 11,
+ "size": 268864,
+ "sha256": "55e4124ea536c72439d541df6d42f4ba6575920b94bf1ebd9fc8fb9c9d66e52e",
+ "notes": "Faster, snappier movement: quicker walk and sprint, quick acceleration and stops, a more responsive move stick, faster auto-run, faster aim and sprint transitions, and a slightly wider view.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-6-11.pck"
 }
