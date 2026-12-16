@@ -1,8 +1,8 @@
 {
  "base": 6,
- "content": 6,
- "size": 38900992,
- "sha256": "333ce0355eee57b507874f8981dc45af4f7acef92e950020a0210f46646e4c1c",
- "notes": "Your button layout is now the default (tidied and evenly spaced) with new bold icons, a smaller layout editor you can move, no more muzzle smoke, inventory scrolling fixed and everything on one screen, a VIEW button to inspect guns full screen, and arms that stay natural when aiming up or down.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-6-6.pck"
+ "content": 7,
+ "size": 38900880,
+ "sha256": "f667020b726054f53685a0029785030ad72783af8bbed161037e6ee6059a7c1b",
+ "notes": "Smaller buttons laid out like Call of Duty Mobile's default handheld layout, sized for the iPhone 14 screen. Your saved layout and button size are reset once so you get the new layout.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-6-7.pck"
 }
