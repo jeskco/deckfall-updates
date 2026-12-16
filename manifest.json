@@ -1,8 +1,8 @@
 {
  "base": 6,
- "content": 11,
- "size": 268864,
- "sha256": "55e4124ea536c72439d541df6d42f4ba6575920b94bf1ebd9fc8fb9c9d66e52e",
- "notes": "Faster, snappier movement: quicker walk and sprint, quick acceleration and stops, a more responsive move stick, faster auto-run, faster aim and sprint transitions, and a slightly wider view.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-6-11.pck"
+ "content": 12,
+ "size": 277760,
+ "sha256": "f23f3c727c416c73628ca9a3fbe1928802cdca37fef67f52b5c71860cd8348f8",
+ "notes": "CoD-style jump (JUMP button, Space, controller A), aim assist with an on/off setting, a lower tactical crouch walk that fits the soldier, arms that stay natural when looking far up or down, and a new steel finish for the pistol.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-6-12.pck"
 }
