@@ -1,8 +1,8 @@
 {
  "base": 6,
- "content": 1,
- "size": 38772372,
- "sha256": "557b93b08a158fa5d1b940eb0c49a45eba8108641f11064e3a081c141438a909",
- "notes": "Water gun has no clip now, holo and red dot sights sit properly on the guns, and the soldier really runs when sprinting.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-6-1.pck"
+ "content": 2,
+ "size": 38795824,
+ "sha256": "ae8bd77a7449b6f590b85156b0b1decf4d778214df87380204c161546678accf",
+ "notes": "The water gun is now called WATER GUN. New in Settings: EDIT BUTTON LAYOUT (drag, resize and fade the touch buttons and the move stick) and CONTROLLER BUTTONS (remap every controller button).",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-6-2.pck"
 }
