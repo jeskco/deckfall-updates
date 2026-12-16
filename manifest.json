@@ -1,8 +1,8 @@
 {
  "base": 6,
- "content": 4,
- "size": 38808336,
- "sha256": "d0e75fa9c12c6b9f0ee82c895d790c9dff586e1ef44346d59468cc245001381e",
- "notes": "Clear 4K-style optics: the holo and red dot now use clean coated glass you can see straight through, with razor-sharp reticles. Polished menus: settings in tabs, drag anywhere to scroll (settings, loadout and credits), new toggles and rows, cleaner loadout.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-6-4.pck"
+ "content": 5,
+ "size": 38889296,
+ "sha256": "b0f096212b89e8e0fdf054edb3871633154eab500727df3ca2a420ab8c072d2d",
+ "notes": "New CoD-style HUD (minimap, gun picture with ammo, dynamic crosshair, reload ring), new icon buttons laid out like CoD plus a left fire button, touch scrolling fixed, lighter muzzle smoke, slimmer holo sight, polished start screen and loadout.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-6-5.pck"
 }
