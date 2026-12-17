@@ -1,8 +1,8 @@
 {
  "base": 20,
- "content": 17,
- "size": 930520,
- "sha256": "16e5fe19a12fedc88c7bc9c92e28ca0f0fd92d9c35762edbcbdd83d94534f448",
- "notes": "Opening cutscene: his arm no longer twists when he reaches for the rifle. The rifle lies so the grip faces his hand and the hand comes down onto it naturally.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-20-17.pck"
+ "content": 18,
+ "size": 990108,
+ "sha256": "b3043a51a337545e79463685d0161b1e247d375eff28e438727dad2820ff3d8e",
+ "notes": "New opening: he wakes up sitting on the lab floor, looks around and stands up with empty hands. Your rifle is lying somewhere in the room: FIND YOUR WEAPON and tap GRAB to pick it up.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-20-18.pck"
 }
