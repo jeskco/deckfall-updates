@@ -1,8 +1,8 @@
 {
  "base": 20,
- "content": 16,
- "size": 930296,
- "sha256": "7b3d6cd5360fa8f54c8766042942c365ae13fd1edfcc96100adc30021ebfe8d4",
- "notes": "New opening cutscene with real motion capture: he starts sitting on the floor with the rifle in view, comes round and looks about, gets up, picks the rifle up off the floor and turns round with it raised.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-20-16.pck"
+ "content": 17,
+ "size": 930520,
+ "sha256": "16e5fe19a12fedc88c7bc9c92e28ca0f0fd92d9c35762edbcbdd83d94534f448",
+ "notes": "Opening cutscene: his arm no longer twists when he reaches for the rifle. The rifle lies so the grip faces his hand and the hand comes down onto it naturally.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-20-17.pck"
 }
