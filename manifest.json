@@ -1,8 +1,8 @@
 {
- "base": 6,
- "content": 14,
- "size": 78644640,
- "sha256": "8923e0d3c4ce5cbca9c64d843032d4da6e634ff9c897c151172b347e3aa75562",
- "notes": "Opening cutscene fixed: nothing goes through the floor any more (feet and hands stay planted), a natural sit-up, reach and pick-up of the gun, one-knee rise. New: Settings > REPLAY OPENING plays the cutscene again any time.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-6-14.pck"
+ "base": 20,
+ "content": 15,
+ "size": 29908,
+ "sha256": "5c09a159fe65320da14f3b4610f192e36f14a4632ec21f671c99a1ff7c44ab9d",
+ "notes": "Opening cutscene polish: feet stay on the floor (heel and toe checked every frame), relaxed fingers that open as he reaches and close around the grip, cleaner legs when he stands, and a real stepping turn with the gun instead of a stiff spin.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-20-15.pck"
 }
