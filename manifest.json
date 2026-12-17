@@ -1,8 +1,8 @@
 {
  "base": 6,
- "content": 13,
- "size": 78643296,
- "sha256": "de1a95acc435263f70f969bc1d156e1fae9d50447c8e34213badd1b1fa3b46e4",
- "notes": "New opening: you wake up in a sci-fi lab (cutscene, skippable, can be turned off in Settings). The lab is fully walled in; walk through GATE 07 to reach the range.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-6-13.pck"
+ "content": 14,
+ "size": 78644640,
+ "sha256": "8923e0d3c4ce5cbca9c64d843032d4da6e634ff9c897c151172b347e3aa75562",
+ "notes": "Opening cutscene fixed: nothing goes through the floor any more (feet and hands stay planted), a natural sit-up, reach and pick-up of the gun, one-knee rise. New: Settings > REPLAY OPENING plays the cutscene again any time.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-6-14.pck"
 }
