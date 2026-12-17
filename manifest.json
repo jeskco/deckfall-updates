@@ -1,8 +1,8 @@
 {
  "base": 20,
- "content": 15,
- "size": 29908,
- "sha256": "5c09a159fe65320da14f3b4610f192e36f14a4632ec21f671c99a1ff7c44ab9d",
- "notes": "Opening cutscene polish: feet stay on the floor (heel and toe checked every frame), relaxed fingers that open as he reaches and close around the grip, cleaner legs when he stands, and a real stepping turn with the gun instead of a stiff spin.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-20-15.pck"
+ "content": 16,
+ "size": 930296,
+ "sha256": "7b3d6cd5360fa8f54c8766042942c365ae13fd1edfcc96100adc30021ebfe8d4",
+ "notes": "New opening cutscene with real motion capture: he starts sitting on the floor with the rifle in view, comes round and looks about, gets up, picks the rifle up off the floor and turns round with it raised.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-20-16.pck"
 }
