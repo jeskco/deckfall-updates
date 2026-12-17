@@ -1,8 +1,8 @@
 {
  "base": 6,
- "content": 12,
- "size": 277760,
- "sha256": "f23f3c727c416c73628ca9a3fbe1928802cdca37fef67f52b5c71860cd8348f8",
- "notes": "CoD-style jump (JUMP button, Space, controller A), aim assist with an on/off setting, a lower tactical crouch walk that fits the soldier, arms that stay natural when looking far up or down, and a new steel finish for the pistol.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-6-12.pck"
+ "content": 13,
+ "size": 78643296,
+ "sha256": "de1a95acc435263f70f969bc1d156e1fae9d50447c8e34213badd1b1fa3b46e4",
+ "notes": "New opening: you wake up in a sci-fi lab (cutscene, skippable, can be turned off in Settings). The lab is fully walled in; walk through GATE 07 to reach the range.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-6-13.pck"
 }
