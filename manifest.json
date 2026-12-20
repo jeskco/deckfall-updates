@@ -1,8 +1,8 @@
 {
- "base": 20,
- "content": 19,
- "size": 317157704,
- "sha256": "7ed9737965aa8214e054f1f380fc4b9fe4d3fe831de64c45dd8e05f7a1a19d56",
- "notes": "New weapon: the NERF Retaliator in its original colours, full 4K. Find it on the range's weapon wall or equip it from the loadout. Take off the barrel extension, front grip and stock in the loadout. The clip drops on reload and you pull the priming handle when it's empty.",
- "asset_id": 911305639
+ "base": 33,
+ "content": 20,
+ "size": 561136,
+ "sha256": "6eaa58e30c7d06e9feb447e21a0454ab2ae1c130ab5dd1b5eb3074c35038cafa",
+ "notes": "Meet Bip, your little helper robot! He floats up beside you, talks you through the game (find your weapon, the gate, reloads, nice shots), and his eyes and mouth move when he speaks. Turn him off, hide his subtitles or change his voice volume in Settings.",
+ "asset_id": 912213107
 }
