@@ -1,8 +1,8 @@
 {
  "base": 33,
- "content": 21,
- "size": 22324280,
- "sha256": "95eef5dfff8895a3fad5fc06740c384ca0d5eedacb427c6a9c806673727f86e2",
- "notes": "Bip now floats farther away from you, and when you aim he moves up out of your view.",
- "asset_id": 912551841
+ "content": 22,
+ "size": 22352536,
+ "sha256": "1a1b477d3f81564c9ee9aa8d12e705e62a04e8c039484c817c6a058f2b8264df",
+ "notes": "Gun files can now have their own suppressor sound, iron sights when the optic is off, and a clear built-in red dot. Ready for the CZ Scorpion EVO 3 gun file.",
+ "asset_id": 912731395
 }
