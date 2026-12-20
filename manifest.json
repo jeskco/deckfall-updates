@@ -1,8 +1,8 @@
 {
  "base": 20,
- "content": 18,
- "size": 990108,
- "sha256": "b3043a51a337545e79463685d0161b1e247d375eff28e438727dad2820ff3d8e",
- "notes": "New opening: he wakes up sitting on the lab floor, looks around and stands up with empty hands. Your rifle is lying somewhere in the room: FIND YOUR WEAPON and tap GRAB to pick it up.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-20-18.pck"
+ "content": 19,
+ "size": 317157704,
+ "sha256": "7ed9737965aa8214e054f1f380fc4b9fe4d3fe831de64c45dd8e05f7a1a19d56",
+ "notes": "New weapon: the NERF Retaliator in its original colours, full 4K. Find it on the range's weapon wall or equip it from the loadout. Take off the barrel extension, front grip and stock in the loadout. The clip drops on reload and you pull the priming handle when it's empty.",
+ "asset_id": 911305639
 }
