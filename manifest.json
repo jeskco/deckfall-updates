@@ -1,8 +1,8 @@
 {
  "base": 33,
- "content": 23,
- "size": 22352540,
- "sha256": "3035eac644b3087331509a46c07dfb0278de01ddab675d652dd41e11ad8cbdac",
- "notes": "Bip is about 1.5 times bigger, so he's easier to see.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-33-23.pck"
+ "content": 24,
+ "size": 22354172,
+ "sha256": "b898d6a43eb1a220f1f4e0856bb90261425801ce23df9433866f008961aa4459",
+ "notes": "Bip can't float through walls or machines anymore.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-33-24.pck"
 }
