@@ -1,8 +1,8 @@
 {
  "base": 41,
- "content": 2,
- "size": 108840,
- "sha256": "e80d1b00d71172f574062931873106b29facfc02fff7a74aa3b9fbbd2e540c65",
- "notes": "Free movement in third person: the left stick turns him to walk any direction, even toward the camera. Aiming or shooting faces forward like before. Toggle in Settings > Controls.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-41-2.pck"
+ "content": 3,
+ "size": 151776,
+ "sha256": "de94176e26006ba8d01adae4cd729b075ac0d4165b98cc7ae0909a1ddb6a0c47",
+ "notes": "Sprinter-style run: when he jogs or sprints without a gun, his elbows bend and his arms pump in front, in time with his legs.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-41-3.pck"
 }
