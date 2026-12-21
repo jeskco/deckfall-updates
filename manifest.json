@@ -1,8 +1,8 @@
 {
  "base": 33,
- "content": 31,
- "size": 101120804,
- "sha256": "be9dfbb2062327c53264a7bae6178416250139056d7ca0080e0aebb2c323782c",
- "notes": "Cyberpunk gun skins (Neon Noir): dark gunmetal, glowing magenta parts and cyan neon trim. The Nerf and the water gun keep their own look. New title screen layout.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-33-31.pck"
+ "content": 32,
+ "size": 281041620,
+ "sha256": "49b0431e17152afe1e8e1460f7aedbed96761f623e8d3cc7273121ecb6e47d21",
+ "notes": "Gun skins switched to the Hazard style: yellow panels, cyan glowing parts and magenta neon trim.",
+ "asset_id": 916269515
 }
