@@ -1,8 +1,8 @@
 {
  "base": 41,
- "content": 3,
- "size": 151776,
- "sha256": "de94176e26006ba8d01adae4cd729b075ac0d4165b98cc7ae0909a1ddb6a0c47",
- "notes": "Sprinter-style run: when he jogs or sprints without a gun, his elbows bend and his arms pump in front, in time with his legs.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-41-3.pck"
+ "content": 4,
+ "size": 170632,
+ "sha256": "f431937496b69d519c9395191b448a8612550f06b8f1d6b4f220d9cb91b79c57",
+ "notes": "Looser, more natural walk: his hips and shoulders swing with each step and his back is relaxed instead of stiff.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-41-4.pck"
 }
