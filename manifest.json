@@ -1,8 +1,8 @@
 {
  "base": 33,
- "content": 30,
- "size": 101104812,
- "sha256": "dab005b81cd0e9c74b1d337d75adc46b8d1bfcd0afc0f7de57ebb3ba3814ec86",
- "notes": "New cyberpunk look for the whole interface: neon octagon buttons, glitch-style ammo counter, octagon minimap and new menus, loadout and title screen.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-33-30.pck"
+ "content": 31,
+ "size": 101120804,
+ "sha256": "be9dfbb2062327c53264a7bae6178416250139056d7ca0080e0aebb2c323782c",
+ "notes": "Cyberpunk gun skins (Neon Noir): dark gunmetal, glowing magenta parts and cyan neon trim. The Nerf and the water gun keep their own look. New title screen layout.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-33-31.pck"
 }
