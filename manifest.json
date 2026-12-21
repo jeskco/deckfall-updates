@@ -1,8 +1,8 @@
 {
  "base": 41,
- "content": 4,
- "size": 170632,
- "sha256": "f431937496b69d519c9395191b448a8612550f06b8f1d6b4f220d9cb91b79c57",
- "notes": "Looser, more natural walk: his hips and shoulders swing with each step and his back is relaxed instead of stiff.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-41-4.pck"
+ "content": 5,
+ "size": 171112,
+ "sha256": "e412e46bb19d8a545c3833022285a6590d5e8d517c8ca651e57a119bbd055381",
+ "notes": "Lower, more natural gun carry in third person: gun held low at the chest, drops lower while running, still shouldered when aiming.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-41-5.pck"
 }
