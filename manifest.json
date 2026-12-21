@@ -1,8 +1,8 @@
 {
  "base": 33,
- "content": 25,
- "size": 101008368,
- "sha256": "f80a9ed651f90f9ea154973a6bd86e0a7fab59955944d33868ffa05d3c63b320",
- "notes": "New look: the soldier now has a real face under a removable helmet (Settings: Wear the helmet, Face mask), his hoodie collar, smoother elbows/knees/shoulders, and third person is the default view.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-33-25.pck"
+ "content": 26,
+ "size": 101037664,
+ "sha256": "f9691f4b4e85e9056888c552a355f3a4e0005ad3f443211ea444838947f62c77",
+ "notes": "Real motion-capture movement: new walk, jog, sprint, backpedal, strafe and crouch-walk with planted feet. The legs turn toward where you run while the gun stays on target.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-33-26.pck"
 }
