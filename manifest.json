@@ -1,8 +1,8 @@
 {
  "base": 33,
- "content": 29,
- "size": 101040320,
- "sha256": "c6a695608cded8486e9fd8b700fbd96eb999cf8fa92d3937bdf0110c650391bd",
- "notes": "Long guns (shotgun, Scorpion and others) now sit against the shoulder instead of going into his chest. Crouch-walking sideways or diagonally keeps the knees and feet apart.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-33-29.pck"
+ "content": 30,
+ "size": 101104812,
+ "sha256": "dab005b81cd0e9c74b1d337d75adc46b8d1bfcd0afc0f7de57ebb3ba3814ec86",
+ "notes": "New cyberpunk look for the whole interface: neon octagon buttons, glitch-style ammo counter, octagon minimap and new menus, loadout and title screen.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-33-30.pck"
 }
