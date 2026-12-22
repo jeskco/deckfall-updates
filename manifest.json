@@ -1,8 +1,8 @@
 {
  "base": 41,
- "content": 25,
- "size": 19792428,
- "sha256": "ac1a2037d847fad2aee266d2e1279314745fe990c1c3248def4f37384bfd72dc",
- "notes": "Emotes are gone, and about 50 more deck activities are done with real hands: arcade, dice, saw, forge, spray paint, treadmill and more. (20 MB if you have the last update, 521 MB if not. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-41-25.pck"
+ "content": 26,
+ "size": 19829680,
+ "sha256": "aeb7a1eeb3acf1f0c1a311e13b58b08de1a73b4cfe97dfa70cc9d019ae1d14a9",
+ "notes": "The gym, stage and games are real now: bench press, boxing, piano, drums, pool, darts, basketball, air hockey, slot machines, fishing and more. (19 MB if you have the last update, 521 MB if not. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-41-26.pck"
 }
