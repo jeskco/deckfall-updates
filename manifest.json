@@ -1,8 +1,8 @@
 {
  "base": 41,
- "content": 29,
- "size": 19886004,
- "sha256": "86a702d0db386e4081378bf134467a6ee6fa6cb1b205016185034646eecb4199",
- "notes": "Clothes stay whole when you sit, bend, lie down or raise your arms: no skin at the waist, no shirt through a jacket. (62 MB if you have the last update, 621 MB if not. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-41-29.pck"
+ "content": 30,
+ "size": 19931560,
+ "sha256": "c1bd2aac9cd6b7d08ee30dd8ee52c2d6082dc173c97dc462e4f5f700f74985a7",
+ "notes": "The playground works for real: monkey bars, climbing wall, slides, trampoline, sand castles. Skateboard tricks, and ride the skate park boards. (19 MB if you have the last update, 622 MB if not. Stay on Wi-Fi until the game starts.) (20 MB if you have the last update. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-41-30.pck"
 }
