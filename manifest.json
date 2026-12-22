@@ -1,8 +1,8 @@
 {
  "base": 41,
- "content": 11,
- "size": 2665812,
- "sha256": "65dc6556b8cbd6cdae1682b25c541c33fab8de4c6766470646de5163bd79c4be",
- "notes": "NO MORE FREEZES: getting out of bed, changing area and meeting new people on the decks no longer stop the game. That work now happens on the loading screen, so loading takes a little longer. The fan in your bedroom spins. (3 MB if you have the last update, 200 MB if not. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-41-11.pck"
+ "content": 12,
+ "size": 2674396,
+ "sha256": "83dd712158c06aa43321ca83a94c8eed3bd2124f344fb4dfc6a6f76f0dacaa27",
+ "notes": "NEW CAMERA: it stays locked on your character and swings round behind you when you steer. The right side still looks all the way round (switch it off in Settings, CONTROLS). Smoother walking, a slower run with higher knees, and less work in your room and the lab. Settings, VIDEO & AUDIO now has a FREEZE REPORT. (3 MB if you have the last update, 200 MB if not. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-41-12.pck"
 }
