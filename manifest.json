@@ -1,8 +1,8 @@
 {
  "base": 41,
- "content": 10,
- "size": 2635384,
- "sha256": "4180a83cd4fc55ca7a0e1a119a1348b636d0ba86ac627bb027cbeabfbd3558b2",
- "notes": "BETTER MOVES: you and everyone on the station stand straight, with both arms hanging the same, and swing them naturally. No more bow legs when you walk and run. You now start the game lying on your bed, and START plays you getting up. (4 MB if you have the last update, 200 MB if not. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-41-10.pck"
+ "content": 11,
+ "size": 2665812,
+ "sha256": "65dc6556b8cbd6cdae1682b25c541c33fab8de4c6766470646de5163bd79c4be",
+ "notes": "NO MORE FREEZES: getting out of bed, changing area and meeting new people on the decks no longer stop the game. That work now happens on the loading screen, so loading takes a little longer. The fan in your bedroom spins. (3 MB if you have the last update, 200 MB if not. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-41-11.pck"
 }
