@@ -1,8 +1,8 @@
 {
  "base": 41,
- "content": 21,
- "size": 12362856,
- "sha256": "6bcf3ab7319a5c123afde80365cd2a1d4a6445ff79253b76a3c5b42edff513f0",
- "notes": "Real hands and real actions: doors, drawers, faucets and stoves really work, and the game remembers what you did.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-41-21.pck"
+ "content": 22,
+ "size": 19937036,
+ "sha256": "c56fa83cbded9a9e7b3829856a605f15312263f52a421ec7fc543fbf5a040863",
+ "notes": "Four places with things to do on every deck, pools you can walk into, and patch notes in Settings. (19 MB if you updated today, 520 MB if not. Use Wi-Fi.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-41-22.pck"
 }
