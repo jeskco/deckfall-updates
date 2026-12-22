@@ -1,8 +1,8 @@
 {
  "base": 41,
- "content": 7,
- "size": 398708376,
- "sha256": "52a99a49739378404a7cecc1ae841c8bfc9bc67542c60f54aa862d87673912db",
- "notes": "PEOPLE: the station is alive. 250 different people, each with their own face, hair, clothes and job, walk, talk, sit and work on all 12 decks. Big download, best on Wi-Fi.",
- "asset_id": 918910994
+ "content": 8,
+ "size": 206692420,
+ "sha256": "0736c0a0bd15545da5c223be4f4eda2f17d1135af5d23fb71cabd40e612f7683",
+ "notes": "SMOOTHER: a full PS2 look with much smaller textures and models, so your phone should stay cooler and play smoother. You now play as one of the station's people (pick who in Settings, CHARACTER). Better arms and clothes, and everyone is busy: calls, drinks, sweeping, dancing. Smaller download than last time.",
+ "asset_id": 919144465
 }
