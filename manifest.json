@@ -1,8 +1,8 @@
 {
  "base": 41,
- "content": 12,
- "size": 2674396,
- "sha256": "83dd712158c06aa43321ca83a94c8eed3bd2124f344fb4dfc6a6f76f0dacaa27",
- "notes": "NEW CAMERA: it stays locked on your character and swings round behind you when you steer. The right side still looks all the way round (switch it off in Settings, CONTROLS). Smoother walking, a slower run with higher knees, and less work in your room and the lab. Settings, VIDEO & AUDIO now has a FREEZE REPORT. (3 MB if you have the last update, 200 MB if not. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-41-12.pck"
+ "content": 13,
+ "size": 2690736,
+ "sha256": "bd9832a16d70bf586629a3a73e01d9d52d9b69513d0abd4ccbadd17652645780",
+ "notes": "BODIES REBUILT: extra bones in every shoulder, elbow, wrist, hip and knee, so arms and legs bend like real ones. Tighter clothes, slimmer sleeves, fingers that wrap round the grips. Your hands push you up out of bed. 13 ways of walking, joggers on the decks, and an easy walk when your hands are empty. 13 new Black hairstyles: afros, fades, waves, cornrows, twists, locs and braids. (70 MB if you have the last update, 268 MB if not. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-41-13.pck"
 }
