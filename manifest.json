@@ -1,8 +1,8 @@
 {
  "base": 41,
- "content": 30,
- "size": 19931560,
- "sha256": "c1bd2aac9cd6b7d08ee30dd8ee52c2d6082dc173c97dc462e4f5f700f74985a7",
- "notes": "The playground works for real: monkey bars, climbing wall, slides, trampoline, sand castles. Skateboard tricks, and ride the skate park boards. (19 MB if you have the last update, 622 MB if not. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-41-30.pck"
+ "content": 31,
+ "size": 19995852,
+ "sha256": "d0c0718f66e6074d19d3bb2c0fee41378e88ef45b2d710b390c5d68d9ea77c59",
+ "notes": "Swim in the pools, ride the paddle board and the flamingo, throw and kick balls, shoot, use a bow, and look at the stars. (19 MB if you have the last update, 622 MB if not. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-41-31.pck"
 }
