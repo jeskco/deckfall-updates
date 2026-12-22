@@ -1,8 +1,8 @@
 {
  "base": 41,
- "content": 28,
- "size": 19885156,
- "sha256": "3a30f77651ae45cfc2b3f331a3095a6983f10bffa21935f979a48eff99236c9a",
- "notes": "Real work on the decks: pump, chop wood, pot plants, lift crates, sort the belt, refuel, run lab tests, make coffee and more. (19 MB if you have the last update, 579 MB if not. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-41-28.pck"
+ "content": 29,
+ "size": 19886004,
+ "sha256": "86a702d0db386e4081378bf134467a6ee6fa6cb1b205016185034646eecb4199",
+ "notes": "Clothes stay whole when you sit, bend, lie down or raise your arms: no skin at the waist, no shirt through a jacket. (62 MB if you have the last update, 621 MB if not. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-41-29.pck"
 }
