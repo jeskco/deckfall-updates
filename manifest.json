@@ -1,8 +1,8 @@
 {
  "base": 41,
- "content": 19,
- "size": 10984688,
- "sha256": "478df4734b0224b74078990d60fb978240fc21ea547aa73626b69fcab7d20f7b",
- "notes": "BETTER BODIES: every person has 34 new hand bones, with a real knuckle in every finger joint, so fingers and thumbs bend like real ones. On stairs, feet now land on every step, going up and down, walking and running, and knees only bend forwards. Wrists stop where real ones stop. All gloves are rebuilt so they follow each finger and no skin pokes through. (61 MB if you have the last update, 511 MB if not. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-41-19.pck"
+ "content": 20,
+ "size": 12238704,
+ "sha256": "b04c72b328feffe5a8d9b9020da95cd148c1bf239f2e4843ff70e85c1e323135",
+ "notes": "CONCOURSE IS OPEN: deck 9 now has four big places with things to do. PIXEL ARCADE: arcade machines, racing seats, dance machines, claw machines, hoops, pinball, air hockey and pool. Win tickets and trade them at the prize counter. LUCKY STAR CASINO: slots, blackjack, poker, roulette, dice and a wheel. STARLIGHT DINER: booths, a long counter, a kitchen and a terrace. THE ORBIT: a stage, a DJ booth, a piano, a microphone and a lit dance floor. Also fixed: dancing and other full-body moves out on the decks could break when people were near. (12 MB if you have the last update, 513 MB if not. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-41-20.pck"
 }
