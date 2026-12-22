@@ -1,8 +1,8 @@
 {
  "base": 41,
- "content": 9,
- "size": 2629768,
- "sha256": "c7d73eaa7d32ab4d4ae75b1dd4caad2f411d04da122c9c2fb872b48f5d82239c",
- "notes": "THE OPEN CITY: all 12 decks rebuilt. The maze of rooms is gone. Now there are wide streets, squares, parks and a pool under a glass roof with the planet overhead, and 70 empty lots waiting for stores and buildings. Open the station map to see the lots in gold. (Downloads in 4 steps, 198 MB in all. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-41-9.pck"
+ "content": 10,
+ "size": 2635384,
+ "sha256": "4180a83cd4fc55ca7a0e1a119a1348b636d0ba86ac627bb027cbeabfbd3558b2",
+ "notes": "BETTER MOVES: you and everyone on the station stand straight, with both arms hanging the same, and swing them naturally. No more bow legs when you walk and run. You now start the game lying on your bed, and START plays you getting up. (4 MB if you have the last update, 200 MB if not. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-41-10.pck"
 }
