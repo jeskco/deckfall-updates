@@ -1,8 +1,8 @@
 {
  "base": 41,
- "content": 33,
- "size": 20305492,
- "sha256": "f227f3c60fda86f95720b9a5a2c90d6837c1fb79536f5d56e919518f1e523287",
- "notes": "250 new pairs of shoes, slides and boots, plus 24 socks. Feet sit right in every shoe and no longer twist or point. (122 MB if you have the last update, 725 MB if not. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-41-33.pck"
+ "content": 34,
+ "size": 20375084,
+ "sha256": "f23c3d2f4600d9dce3e812bdae2aa6df85c488ce16aa5366c960637990c7fe55",
+ "notes": "Wear a backpack that holds your guns, food and things. Player stats grow with what you do. Dive under water in the pools. (20 MB if you have the last update, 725 MB if not. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-41-34.pck"
 }
