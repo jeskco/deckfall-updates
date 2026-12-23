@@ -1,8 +1,8 @@
 {
  "base": 45,
- "content": 2,
- "size": 9346844,
- "sha256": "21a4714fc3c246bc9498184a2cf757685153bad66f1d0c14f672ee79d08825b2",
- "notes": "Fighting is fast now: every tap is a hit that lands at once.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-45-2.pck"
+ "content": 3,
+ "size": 9444776,
+ "sha256": "bc453d608dc1c1b65f965f1c4da7bac42316a9c20f4425541ff4949687054908",
+ "notes": "Mod menu and cheat codes: look up and take anything in the game, from the pause menu.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-45-3.pck"
 }
