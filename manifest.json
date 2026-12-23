@@ -1,8 +1,8 @@
 {
  "base": 41,
- "content": 39,
- "size": 63375468,
- "sha256": "3955d3df3f6cf833ffee46265fe7619714bcbde4814da54dfb992dde240a8fdd",
- "notes": "Fixed: your character no longer stays behind when you get out of a car or stop an activity. (60 MB if you have the last update, 853 MB if not. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-41-39.pck"
+ "content": 40,
+ "size": 84074364,
+ "sha256": "c4162db4a4d101a838b8dd73b64f8a96d3d240350f71a0bd1f7d59b7b52420a6",
+ "notes": "DECKFALL is a zombie survival game now: a dark Texas town, 1,683 items, and a full guide inside. (120 MB if you have the last update, 913 MB if not. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-41-40.pck"
 }
