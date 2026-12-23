@@ -1,8 +1,8 @@
 {
  "base": 45,
- "content": 1,
- "size": 9344956,
- "sha256": "8335b3b72f643bde0e96cb4600ae388cb0afb8faad594cb8d8f148abdb15d491",
- "notes": "Ragdolls, new zombie attacks, harder-hitting fights, and hands that really do every job.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-45-1.pck"
+ "content": 2,
+ "size": 9346844,
+ "sha256": "21a4714fc3c246bc9498184a2cf757685153bad66f1d0c14f672ee79d08825b2",
+ "notes": "Fighting is fast now: every tap is a hit that lands at once.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-45-2.pck"
 }
