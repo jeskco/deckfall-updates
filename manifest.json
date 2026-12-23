@@ -1,8 +1,8 @@
 {
- "base": 41,
- "content": 40,
- "size": 84074364,
- "sha256": "c4162db4a4d101a838b8dd73b64f8a96d3d240350f71a0bd1f7d59b7b52420a6",
- "notes": "DECKFALL is a zombie survival game now: a dark Texas town, 1,683 items, and a full guide inside. (120 MB if you have the last update, 913 MB if not. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-41-40.pck"
+ "base": 45,
+ "content": 1,
+ "size": 9344956,
+ "sha256": "8335b3b72f643bde0e96cb4600ae388cb0afb8faad594cb8d8f148abdb15d491",
+ "notes": "Ragdolls, new zombie attacks, harder-hitting fights, and hands that really do every job.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-45-1.pck"
 }
