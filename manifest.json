@@ -1,8 +1,8 @@
 {
  "base": 45,
- "content": 5,
- "size": 97971848,
- "sha256": "3f622fccc1d86f8e6d19c2374ca788d21521d01de2c6c9199ba8eeb399dcff71",
- "notes": "Cleaner menus and settings, a picture for every item, and a guide that shows what to look for and where to find anything.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-45-5.pck"
+ "content": 6,
+ "size": 98436392,
+ "sha256": "9656c36b3d6395e4ace74c323c379e2b21a294ab608ef62e94b971117d61bb40",
+ "notes": "The new name World of Zomvora, menus as clear cards without scrolling, and a smoother game.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-45-6.pck"
 }
