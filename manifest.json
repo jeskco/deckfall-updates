@@ -1,8 +1,8 @@
 {
  "base": 45,
- "content": 3,
- "size": 9444776,
- "sha256": "bc453d608dc1c1b65f965f1c4da7bac42316a9c20f4425541ff4949687054908",
- "notes": "Mod menu and cheat codes: look up and take anything in the game, from the pause menu.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-45-3.pck"
+ "content": 4,
+ "size": 95244724,
+ "sha256": "7902db70da0d97fc8e606c9647f24b4920522199b8f62cc2c33e680e462286d9",
+ "notes": "45 new guns with 57 parts and paints, grenades and mines, a GUNS menu, and a different hold for every kind of gun.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-45-4.pck"
 }
