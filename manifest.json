@@ -1,8 +1,8 @@
 {
  "base": 46,
- "content": 2,
- "size": 57354112,
- "sha256": "3d92a5d77bbf50bb22d9e87ddc9c288c1d9a610e5704338ee6b7e2ae153474b1",
- "notes": "The world is Texas now: 31 cities and towns, named streets, signs, traffic lights, and windows you can see through.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-46-2.pck"
+ "content": 3,
+ "size": 57430564,
+ "sha256": "ecfbd0fc1fbd1f25f439b27b4097c2da5dd6abaaabe46c229cc3bfda7102e94c",
+ "notes": "Every injury shows on your character: wounds, blood, bandages, stitches, splints and limps. Zombies show where you hit them.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-46-3.pck"
 }
