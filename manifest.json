@@ -1,8 +1,8 @@
 {
- "base": 45,
- "content": 10,
- "size": 100652740,
- "sha256": "7dd7df42eb519356389b9b92f8929414959e2b1a15e3d921fe639217a0ba571a",
- "notes": "Climb fences and windows, real jumps, guns that point where they shoot, and a tidy screen where nothing covers the buttons.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-45-10.pck"
+ "base": 46,
+ "content": 1,
+ "size": 3024336,
+ "sha256": "c63f3cd0f2d7f1e9c6398e27da861b7ce8f54a99f0d34dd4dc93b5616320b25b",
+ "notes": "Saved games and rules, cars that crash, trunks, climbing, real jumps, full controller menus and a tidy screen, now for the new app.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-46-1.pck"
 }
