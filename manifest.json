@@ -1,8 +1,8 @@
 {
  "base": 46,
- "content": 9,
- "size": 9021048,
- "sha256": "76eaca89eba123b7ee3de709d8a8c7f697e24b57f5f68f820b6facf6cd266e85",
- "notes": "Utah, Colorado, Arizona and New Mexico: mountains, canyons, deserts, 80 more towns and 314 more tall buildings, all open. (Downloads in 4 steps, 156 MB in all. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-46-9.pck"
+ "content": 10,
+ "size": 8916884,
+ "sha256": "c934b7f8aa6dfdbc596ebc2541d9fe075fbb5bc1d178a8ef9226c6d387b80e77",
+ "notes": "A new look, a map you can read with directions to your marker, better graphics, and no more holes in the highways. (23 MB if you have the last update, 170 MB if not. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-46-10.pck"
 }
