@@ -1,8 +1,8 @@
 {
  "base": 46,
- "content": 10,
- "size": 8916884,
- "sha256": "c934b7f8aa6dfdbc596ebc2541d9fe075fbb5bc1d178a8ef9226c6d387b80e77",
- "notes": "A new look, a map you can read with directions to your marker, better graphics, and no more holes in the highways. (23 MB if you have the last update, 170 MB if not. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-46-10.pck"
+ "content": 11,
+ "size": 8921508,
+ "sha256": "7fb36dcf60544030d6ef6d89c59997e4fefdd7d56376dc81fc144ed5692f0d09",
+ "notes": "You can drop guns now: hold the holster button, or choose the gun in your bag and press DROP IT. Pick it up again any time. (9 MB if you have the last update, 170 MB if not. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-46-11.pck"
 }
