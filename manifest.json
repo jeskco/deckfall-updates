@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 2,
- "size": 727036,
- "sha256": "6bb32adf71a1eda9dcdcd90215b436e862babea43225f9b75ea37e2a7c1518bb",
- "notes": "Tall fences have their own climb now, and JUMP takes you over a fence when you stand still too.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-2.pck"
+ "content": 3,
+ "size": 2548216,
+ "sha256": "05ccf401a6260506bf8295e582eebe87bdde9fccc4696fc0e7af6dbfeeff759d",
+ "notes": "Big rigs: semis, box trucks with ramps, trailers to load and hook up, and trailer homes you can live in and haul.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-3.pck"
 }
