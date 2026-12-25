@@ -1,8 +1,8 @@
 {
  "base": 46,
- "content": 1,
- "size": 3024336,
- "sha256": "c63f3cd0f2d7f1e9c6398e27da861b7ce8f54a99f0d34dd4dc93b5616320b25b",
- "notes": "Saved games and rules, cars that crash, trunks, climbing, real jumps, full controller menus and a tidy screen, now for the new app.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-46-1.pck"
+ "content": 2,
+ "size": 57354112,
+ "sha256": "3d92a5d77bbf50bb22d9e87ddc9c288c1d9a610e5704338ee6b7e2ae153474b1",
+ "notes": "The world is Texas now: 31 cities and towns, named streets, signs, traffic lights, and windows you can see through.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-46-2.pck"
 }
