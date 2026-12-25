@@ -1,8 +1,8 @@
 {
- "base": 46,
- "content": 14,
- "size": 9951404,
- "sha256": "5bd2bf16c662552e282208b3ff50acf86dd029296fae3ba61de0888571150f81",
- "notes": "Play together: up to four players over the same Wi-Fi. One hosts, the others type a 6-digit code. (9 MB if you have the last update, 172 MB if not. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-46-14.pck"
+ "base": 48,
+ "content": 1,
+ "size": 723964,
+ "sha256": "2981b5beb36be5770637fe739521492d02efe9e62505c4ce5b6fb5b2e6027ceb",
+ "notes": "Play together: up to four players over the same Wi-Fi, with a 6-digit code. Also new: a real fence climb.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-1.pck"
 }
