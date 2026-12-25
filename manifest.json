@@ -1,8 +1,8 @@
 {
  "base": 46,
- "content": 3,
- "size": 57430564,
- "sha256": "ecfbd0fc1fbd1f25f439b27b4097c2da5dd6abaaabe46c229cc3bfda7102e94c",
- "notes": "Every injury shows on your character: wounds, blood, bandages, stitches, splints and limps. Zombies show where you hit them.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-46-3.pck"
+ "content": 4,
+ "size": 57497484,
+ "sha256": "a2ff73447d60c7161504ba27cec252991d41d0330b55a8180c3586a670e79ea3",
+ "notes": "Clothes you put on are really worn now, and things you put in your bag stay in it. What had gone missing comes back.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-46-4.pck"
 }
