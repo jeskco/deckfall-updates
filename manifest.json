@@ -1,8 +1,8 @@
 {
  "base": 45,
- "content": 8,
- "size": 100593388,
- "sha256": "01919028c5b28c6e6d767a1287ae0c04dbbacc70bd9ddfc480d106a93f8fec7b",
- "notes": "Cars crumple and knock each other away, doors open outward, trunks and truck beds hold your things, and a view of every car in the menu.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-45-8.pck"
+ "content": 9,
+ "size": 100599452,
+ "sha256": "4a7161329c86adf67d27e08452b7cff63ac19770420abbc0a7b5398257d63a41",
+ "notes": "Every slider and page in the menus works with a controller: right stick turns pages, LT and RT change values.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-45-9.pck"
 }
