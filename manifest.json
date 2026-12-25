@@ -1,8 +1,8 @@
 {
  "base": 45,
- "content": 6,
- "size": 98436392,
- "sha256": "9656c36b3d6395e4ace74c323c379e2b21a294ab608ef62e94b971117d61bb40",
- "notes": "The new name World of Zomvora, menus as clear cards without scrolling, and a smoother game.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-45-6.pck"
+ "content": 7,
+ "size": 100526644,
+ "sha256": "595b38559701958b1b9d25c4a1717253f296f3bc39c06e23bc9631754f44cb94",
+ "notes": "A main menu with saved games, your own rules for a new game, waking up at home when you die, hints, a body picture and your own map marker.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-45-7.pck"
 }
