@@ -1,8 +1,8 @@
 {
  "base": 45,
- "content": 9,
- "size": 100599452,
- "sha256": "4a7161329c86adf67d27e08452b7cff63ac19770420abbc0a7b5398257d63a41",
- "notes": "Every slider and page in the menus works with a controller: right stick turns pages, LT and RT change values.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-45-9.pck"
+ "content": 10,
+ "size": 100652740,
+ "sha256": "7dd7df42eb519356389b9b92f8929414959e2b1a15e3d921fe639217a0ba571a",
+ "notes": "Climb fences and windows, real jumps, guns that point where they shoot, and a tidy screen where nothing covers the buttons.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-45-10.pck"
 }
