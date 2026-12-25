@@ -1,8 +1,8 @@
 {
  "base": 45,
- "content": 7,
- "size": 100526644,
- "sha256": "595b38559701958b1b9d25c4a1717253f296f3bc39c06e23bc9631754f44cb94",
- "notes": "A main menu with saved games, your own rules for a new game, waking up at home when you die, hints, a body picture and your own map marker.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-45-7.pck"
+ "content": 8,
+ "size": 100593388,
+ "sha256": "01919028c5b28c6e6d767a1287ae0c04dbbacc70bd9ddfc480d106a93f8fec7b",
+ "notes": "Cars crumple and knock each other away, doors open outward, trunks and truck beds hold your things, and a view of every car in the menu.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-45-8.pck"
 }
