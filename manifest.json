@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 9,
- "size": 2685840,
- "sha256": "f91fc3463942a0159dcebef55e0e08c65d6cfc077446af0724df4a4545028032",
- "notes": "The crosshair stays on the screen while you aim and shoot.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-9.pck"
+ "content": 10,
+ "size": 2719728,
+ "sha256": "1c6504b3eef3d9d7d0bb705d7705fe6b84b62c4dcb1be3a1c56f3dd9d49861ff",
+ "notes": "Pictures instead of words on the play and driving buttons, and a clearer GUNS menu with a BACK button.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-10.pck"
 }
