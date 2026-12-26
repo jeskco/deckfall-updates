@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 6,
- "size": 2651228,
- "sha256": "43ac8996c266ff83b0373589959c762cf7c86af615e6d983fe85db87f4c7142b",
- "notes": "The guide now tells you when your marker is set, and a second tap shows the place on the map.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-6.pck"
+ "content": 7,
+ "size": 2660060,
+ "sha256": "2e8566ecb03560b0ee09c63ed20e0155d9b68fd8540efd64c76ea87497f0f5b2",
+ "notes": "His fingers close together around whatever he holds or grabs.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-7.pck"
 }
