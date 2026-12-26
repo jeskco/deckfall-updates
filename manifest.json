@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 17,
- "size": 46208140,
- "sha256": "d0ad48fc3caaa8652d7fde2f9e8ade036a61d6f100c3a6d2923fc625cb773a85",
- "notes": "56 trophies to win, each with a reward. Open SKILLS and choose TROPHIES beside it.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-17.pck"
+ "content": 18,
+ "size": 46579480,
+ "sha256": "010ee30fcc2942b00382e48740ad05adfe25de9943e4d4d463bb97dfa43c878c",
+ "notes": "Shoot everything: bullet holes, bursting windows, flat tires, dark street lamps, burning cars. Parked cars are back on the streets.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-18.pck"
 }
