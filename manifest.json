@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 18,
- "size": 46579480,
- "sha256": "010ee30fcc2942b00382e48740ad05adfe25de9943e4d4d463bb97dfa43c878c",
- "notes": "Shoot everything: bullet holes, bursting windows, flat tires, dark street lamps, burning cars. Parked cars are back on the streets.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-18.pck"
+ "content": 19,
+ "size": 46638580,
+ "sha256": "385fa5ebb89c3cc13705e3b2106e258d97daab41cd1311fc5f6622f9bfd1106c",
+ "notes": "Heads, arms and legs of the zombies come off, depending on where and with what you hit them, with stumps and a lot more blood.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-19.pck"
 }
