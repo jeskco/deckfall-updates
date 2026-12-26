@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 21,
- "size": 51042936,
- "sha256": "34fec08dac97c28b281edf6d7ffd40b9b0babd34f8aa9bfacf33f8083e000eb0",
- "notes": "Trophy wall: a pixel art picture for all 60 trophies, gray until you win them, and a small card on the screen when you do.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-21.pck"
+ "content": 22,
+ "size": 53877088,
+ "sha256": "e10a390adc40adee596e461201503c7e4bdee25a10b7622bd87f58a9c427d2a6",
+ "notes": "Better dogs: new sculpted bodies, real fur, new moves, and nobody walks through them any more. Yours steps out of your way.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-22.pck"
 }
