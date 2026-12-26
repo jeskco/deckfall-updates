@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 25,
- "size": 76694236,
- "sha256": "5891e912dc5bb1928c8547099c1ddb9283bcc3d274f962dccdf3fcf09621b41f",
- "notes": "Fixed: the death screen you could not leave, the crash after killing a survivor, shaking while they talk. New: a BACK button before a new game.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-25.pck"
+ "content": 26,
+ "size": 76694700,
+ "sha256": "bef7ea00df8fcdc88d27bb5c65b63e000f674a8c06f672101144d344a548ae4f",
+ "notes": "BACK before a new game now clicks and lights up when you press it. Includes everything from update 25.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-26.pck"
 }
