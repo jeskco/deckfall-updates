@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 23,
- "size": 76692780,
- "sha256": "1f831e226f77e30db897715c0a8d6b99fcb91e8e1e6cf841849d9b245f4732bd",
- "notes": "Living people: 24 survivors and travelers to find. Talk out loud, trade, do jobs, patch them up. They remember, fight, hide and can die.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-23.pck"
+ "content": 24,
+ "size": 76693036,
+ "sha256": "eff259903c1b00edef60338633c67150e500fa478772a9a12901ecf92cb64306",
+ "notes": "The dead now hunt the survivors too, scared people run and hide, and friends see them move and talk. Includes all of update 23.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-24.pck"
 }
