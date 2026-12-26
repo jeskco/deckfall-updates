@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 10,
- "size": 2719728,
- "sha256": "1c6504b3eef3d9d7d0bb705d7705fe6b84b62c4dcb1be3a1c56f3dd9d49861ff",
- "notes": "Pictures instead of words on the play and driving buttons, and a clearer GUNS menu with a BACK button.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-10.pck"
+ "content": 11,
+ "size": 7377368,
+ "sha256": "4d2772b3fa8c2e4c445eff8084a209431315302e2d57e0239d5a2a048b614723",
+ "notes": "Every gun has its own real shots, silencer and reload sounds, and the old reload sounds are gone.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-11.pck"
 }
