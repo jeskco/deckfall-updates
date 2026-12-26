@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 13,
- "size": 16207788,
- "sha256": "01ea7e35cde6a9368f81451824af5f4365d267d5cef974e32b5e32bbd95890da",
- "notes": "Smarter zombies: they call each other, come from several sides, cut you off and search for you, with 45 new moves.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-13.pck"
+ "content": 14,
+ "size": 16574744,
+ "sha256": "4807e67bba08a25f3089f5f37923eda457c111faf5116f072c08179def94b353",
+ "notes": "Red moon nights when the dead run, supply planes that drop crates, and hand-drawn maps to buried boxes.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-14.pck"
 }
