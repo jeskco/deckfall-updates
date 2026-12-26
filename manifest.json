@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 24,
- "size": 76693036,
- "sha256": "eff259903c1b00edef60338633c67150e500fa478772a9a12901ecf92cb64306",
- "notes": "The dead now hunt the survivors too, scared people run and hide, and friends see them move and talk. Includes all of update 23.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-24.pck"
+ "content": 25,
+ "size": 76694236,
+ "sha256": "5891e912dc5bb1928c8547099c1ddb9283bcc3d274f962dccdf3fcf09621b41f",
+ "notes": "Fixed: the death screen you could not leave, the crash after killing a survivor, shaking while they talk. New: a BACK button before a new game.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-25.pck"
 }
