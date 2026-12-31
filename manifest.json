@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 28,
- "size": 76714856,
- "sha256": "b5ce14218ca4bb5273cf3ff4a4a702507bd40ec8d41e6d671cef4d7ec326965a",
- "notes": "SETTINGS, CAMERA now has ZOOM FROM ABOVE: bring the camera closer while you are seen from above. Includes everything from update 27.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-28.pck"
+ "content": 29,
+ "size": 76724840,
+ "sha256": "93dd42cf69d337f515943d980adc3c105108695de06a03a9cec00d83fbfad87a",
+ "notes": "Cars drive up trailer ramps, trailer floors no longer flicker, and beds and chairs in trailer homes hold you. Includes everything before.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-29.pck"
 }
