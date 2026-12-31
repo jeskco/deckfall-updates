@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 27,
- "size": 76714664,
- "sha256": "9909e76e97d1a428f66532dd9e34180a120474a358a67a0cf050c10cc13bbc15",
- "notes": "SEEN FROM ABOVE now stays from above when you aim, shoot or go inside: the roof goes away and you see only the room you are in.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-27.pck"
+ "content": 28,
+ "size": 76714856,
+ "sha256": "b5ce14218ca4bb5273cf3ff4a4a702507bd40ec8d41e6d671cef4d7ec326965a",
+ "notes": "SETTINGS, CAMERA now has ZOOM FROM ABOVE: bring the camera closer while you are seen from above. Includes everything from update 27.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-28.pck"
 }
