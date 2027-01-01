@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 55,
- "size": 85117944,
- "sha256": "b4665447dd4699305d3fdcce4546049ccb0c219a282679e7e263f8192be042c9",
- "notes": "Voice chat is ready for the new app 49. App 48 and 49 play together and get the same updates (81 MB if you have the last update, 430 MB if not. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-55.pck"
+ "content": 56,
+ "size": 85130024,
+ "sha256": "103d85d49a56e226aabd89386b27a70a5a14ca28829f68b00eb5b6c5a06f62bb",
+ "notes": "Fire button fixed, fast tapping, no more shaking zombies, one big button for what is near you, guns fall when you crash (81 MB if you have the last update, 430 MB if not. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-56.pck"
 }
