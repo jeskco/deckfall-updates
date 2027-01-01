@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 52,
- "size": 85081404,
- "sha256": "12d87480b733c9519d248bc114258845164ea1701b34c7ff16707aa1de0fe84a",
- "notes": "Ride down into bunkers and labs: generator, keycard, locked rooms, and sick land that needs a gas mask (87 MB if you have the last update, 430 MB if not. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-52.pck"
+ "content": 53,
+ "size": 85099608,
+ "sha256": "fbef5731d2e6fa66cf23bfd677a90438692c0ea79206a72d2bd21228fe30d91a",
+ "notes": "Last stand: hold a farmhouse, mission, gas station, school, town hall or bunker against wave after wave, alone or with friends (81 MB if you have the last update, 430 MB if not. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-53.pck"
 }
