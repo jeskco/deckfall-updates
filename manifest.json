@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 59,
- "size": 85232396,
- "sha256": "64faa00b6a436cd24df2720fd544c6fe027fefb4daf6177fd9d87a0342a206e7",
- "notes": "TV MODE for Screen Mirroring with a controller: bigger words, no finger buttons, more help with the aim (81 MB if you have the last update, 434 MB if not. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-59.pck"
+ "content": 60,
+ "size": 86677724,
+ "sha256": "1bd40de6cd01bc14beba0b20485178c7cb867cb3908d0749f1439c64e396bf2e",
+ "notes": "Gets the game ready for app file 50, which fills your TV by itself when you start Screen Mirroring (84 MB if you have the last update, 437 MB if not. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-60.pck"
 }
