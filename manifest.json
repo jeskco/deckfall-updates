@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 35,
- "size": 67563092,
- "sha256": "ed96a6700784cba96b852aa185b0ff03f0138f613577bfad18e1540219242230",
- "notes": "Smoother: no more short freezes when cars and loaded trucks come into sight, and a smoother start of the game. (64 MB if you have the last update, 170 MB if not. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-35.pck"
+ "content": 36,
+ "size": 67799036,
+ "sha256": "c71c782724cae9feaf29717abd90dd7fadad66d40c0899e175dddc5d020370dc",
+ "notes": "Climb onto and over anything in reach, rooftops too. Sitting without clipping. All new settings. (66 MB if you have the last update, 171 MB if not. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-36.pck"
 }
