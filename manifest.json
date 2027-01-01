@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 39,
- "size": 77342176,
- "sha256": "b0d726c00d4616030ab75271bc3779668cf8b71fcecee6e3a6091f3acbe23e0b",
- "notes": "More than 1,200 new pieces of furniture, every building furnished differently, and walls, floors, roofs and ground redone from real photos. (100 MB if you have the last update, 206 MB if not. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-39.pck"
+ "content": 40,
+ "size": 77345152,
+ "sha256": "52e95fd61f9e9dbca6d303afc6ed240461b997637ce6841149b1f5b3d8e96721",
+ "notes": "Houses, trees, windows and the light on buildings fade in softly while you drive, instead of popping in one by one. (74 MB if you have the last update, 206 MB if not. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-40.pck"
 }
