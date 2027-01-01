@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 60,
- "size": 86677724,
- "sha256": "1bd40de6cd01bc14beba0b20485178c7cb867cb3908d0749f1439c64e396bf2e",
- "notes": "Gets the game ready for app file 50, which fills your TV by itself when you start Screen Mirroring (84 MB if you have the last update, 437 MB if not. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-60.pck"
+ "content": 61,
+ "size": 86699948,
+ "sha256": "43f08ed92339e24d5dd648f7460ffb26a21ba1f4249a3eca44cfd8b11c97f1cd",
+ "notes": "Zombies hang on your moving car, gun upgrades at the workbench, and a marked monster to hunt every night (83 MB if you have the last update, 437 MB if not. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-61.pck"
 }
