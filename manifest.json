@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 41,
- "size": 77379664,
- "sha256": "f05f7aaaa6bb26d0f59002929c94f2f129d152dbaab6338c7600147e455f0f2d",
- "notes": "Six camera styles, a better view from above, and melee that hits, dodges and no longer twists his body. (76 MB if you have the last update, 209 MB if not. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-41.pck"
+ "content": 42,
+ "size": 77521260,
+ "sha256": "f9b478aa69b9f3fd928ecbb865e73f51da96ffb9dc815ee1e482fe1fb06e9d56",
+ "notes": "All 45 guns look like real steel and wood, every shot has a new sound, every magazine falls to the floor, and attachments are fixed. (219 MB if you have the last update, 354 MB if not. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-42.pck"
 }
