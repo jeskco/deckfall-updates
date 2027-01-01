@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 47,
- "size": 78608524,
- "sha256": "41fbd136f912eb89b391871deaacdef9a2cc91514df0eba41c5c68ab404ea584",
- "notes": "New driving and crashes: springs, jumps and cars that roll over. No more invisible blocks on hills. Skating keeps its speed and lands big air. (75 MB if you have the last update, 415 MB if not. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-47.pck"
+ "content": 48,
+ "size": 78645252,
+ "sha256": "86ed84a521496dc69bc0eefbf22afd752aa4b33859e3b6fe126f8ae8d3e4dba8",
+ "notes": "Big storms: tornadoes that throw cars, floods, wildfires and ice storms. The same storm for everyone you play with. (75 MB if you have the last update, 415 MB if not. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-48.pck"
 }
