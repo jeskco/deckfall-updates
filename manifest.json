@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 56,
- "size": 85130024,
- "sha256": "103d85d49a56e226aabd89386b27a70a5a14ca28829f68b00eb5b6c5a06f62bb",
- "notes": "Fire button fixed, fast tapping, no more shaking zombies, one big button for what is near you, guns fall when you crash (81 MB if you have the last update, 430 MB if not. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-56.pck"
+ "content": 57,
+ "size": 85178172,
+ "sha256": "2af71af4d1c1a94d9e2999ddabdace0795f0737cee1302fdb830d6c54ed21b56",
+ "notes": "Weapon wheel, new main menu, pause menu and cheat menu, a switch for no cheats, notes with pictures, harder hits (84 MB if you have the last update, 433 MB if not. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-57.pck"
 }
