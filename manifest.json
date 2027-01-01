@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 53,
- "size": 85099608,
- "sha256": "fbef5731d2e6fa66cf23bfd677a90438692c0ea79206a72d2bd21228fe30d91a",
- "notes": "Last stand: hold a farmhouse, mission, gas station, school, town hall or bunker against wave after wave, alone or with friends (81 MB if you have the last update, 430 MB if not. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-53.pck"
+ "content": 54,
+ "size": 85117848,
+ "sha256": "43404d916c3cfa529da03f0bcf9440765bc3fb5beee2875d4164c1d7bb54f01f",
+ "notes": "Hear your friends talk in the game, louder when they are near. Talking yourself needs the new app, build 49 (81 MB if you have the last update, 430 MB if not. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-54.pck"
 }
