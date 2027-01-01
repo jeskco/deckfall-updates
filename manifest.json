@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 51,
- "size": 85039092,
- "sha256": "7ddc404585c6fa2afbc9caa270b7bcc72a2c3b8f0d47ce1aece82e9ae1ea89fd",
- "notes": "Hordes on the highways, small towns you can make safe with gates and people, and raiders with camps to rob (81 MB if you have the last update, 425 MB if not. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-51.pck"
+ "content": 52,
+ "size": 85081404,
+ "sha256": "12d87480b733c9519d248bc114258845164ea1701b34c7ff16707aa1de0fe84a",
+ "notes": "Ride down into bunkers and labs: generator, keycard, locked rooms, and sick land that needs a gas mask (87 MB if you have the last update, 430 MB if not. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-52.pck"
 }
