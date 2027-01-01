@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 31,
- "size": 91580684,
- "sha256": "341c7d73c01515276b526757f47260620834443d438f3d66d533e82e9ef5a013",
- "notes": "New sky, clouds, fog, rain and storms, and new trees and plants that move in the wind. Includes everything before.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-31.pck"
+ "content": 32,
+ "size": 91695500,
+ "sha256": "e07865d691540c8e39aac020292fee43d35d26370c511e89ac2bab725ca9c1fd",
+ "notes": "Backpack is set down for real, guns go away when you carry things, new run, you shoot where you face, easier controller. Includes everything before.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-32.pck"
 }
