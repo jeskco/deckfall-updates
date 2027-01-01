@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 34,
- "size": 67492444,
- "sha256": "03e12a07b40b20cdddd64789cc189e9bce18afdba8990d6e784b00741c4b8603",
- "notes": "A new Texas: 115 towns on one bigger map, new roads, rails and light poles. Old games move over with bag, skills and home storage. (Downloads in 3 steps, 169 MB in all. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-34.pck"
+ "content": 35,
+ "size": 67563092,
+ "sha256": "ed96a6700784cba96b852aa185b0ff03f0138f613577bfad18e1540219242230",
+ "notes": "Smoother: no more short freezes when cars and loaded trucks come into sight, and a smoother start of the game. (64 MB if you have the last update, 170 MB if not. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-35.pck"
 }
