@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 37,
- "size": 67799452,
- "sha256": "5791f5f7e22ca020663329c6865f049784da7cc39c192faca69b646c9a58e605",
- "notes": "Feet flat on the floor when he sits. Climb onto anything in reach, rooftops too. All new settings. (65 MB if you have the last update, 171 MB if not. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-37.pck"
+ "content": 38,
+ "size": 67846060,
+ "sha256": "5189089854070997986fa3e9f4ca6164dc36c2d932c6b38c5d9ea1caf1aa17f9",
+ "notes": "Smoother start and crowded streets: people, cars and streets are made ready while the game loads, so loading takes a little longer. (65 MB if you have the last update, 171 MB if not. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-38.pck"
 }
