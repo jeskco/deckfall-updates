@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 50,
- "size": 84061944,
- "sha256": "227515781df53c5ffebb8df9abf692eb7e4b0b65daafca1d82142fd065e7d9e6",
- "notes": "Helicopters you can fly, armored trucks with roof guns and a tank with a cannon, all marked on the map (83 MB if you have the last update, 424 MB if not. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-50.pck"
+ "content": 51,
+ "size": 85039092,
+ "sha256": "7ddc404585c6fa2afbc9caa270b7bcc72a2c3b8f0d47ce1aece82e9ae1ea89fd",
+ "notes": "Hordes on the highways, small towns you can make safe with gates and people, and raiders with camps to rob (81 MB if you have the last update, 425 MB if not. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-51.pck"
 }
