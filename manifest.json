@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 30,
- "size": 76785544,
- "sha256": "dfcc54e56ef09219b00cb93549ee6053eeb9fc9e6552e2d16ff25ea5ceacbd54",
- "notes": "New lighting: real headlights, fires and flashlight that light up everything, and shadows of cars and people. Includes everything before.",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-30.pck"
+ "content": 31,
+ "size": 91580684,
+ "sha256": "341c7d73c01515276b526757f47260620834443d438f3d66d533e82e9ef5a013",
+ "notes": "New sky, clouds, fog, rain and storms, and new trees and plants that move in the wind. Includes everything before.",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-31.pck"
 }
