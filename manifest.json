@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 48,
- "size": 78645252,
- "sha256": "86ed84a521496dc69bc0eefbf22afd752aa4b33859e3b6fe126f8ae8d3e4dba8",
- "notes": "Big storms: tornadoes that throw cars, floods, wildfires and ice storms. The same storm for everyone you play with. (75 MB if you have the last update, 415 MB if not. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-48.pck"
+ "content": 49,
+ "size": 78677712,
+ "sha256": "c6c59031cf81f7889a2617c15e51544deac6f69239154ec8b8442d73f64364d3",
+ "notes": "Five bosses, six special zombies, and a disguise that lets you walk among the dead. (75 MB if you have the last update, 415 MB if not. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-49.pck"
 }
