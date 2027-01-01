@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 57,
- "size": 85178172,
- "sha256": "2af71af4d1c1a94d9e2999ddabdace0795f0737cee1302fdb830d6c54ed21b56",
- "notes": "Weapon wheel, new main menu, pause menu and cheat menu, a switch for no cheats, notes with pictures, harder hits (84 MB if you have the last update, 433 MB if not. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-57.pck"
+ "content": 58,
+ "size": 85230200,
+ "sha256": "efdfdfc8cee0539b1e86b8530ed7d5f1243591efc63469325d83331a46e79b46",
+ "notes": "Backpack switcher without pausing, grab and throw zombies, cover, diving, block and counter, anything as a weapon, better throwing (82 MB if you have the last update, 434 MB if not. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-58.pck"
 }
