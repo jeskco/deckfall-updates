@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 63,
- "size": 65533388,
- "sha256": "6b07fc2b14e74ed55f1d7cfe407795411a5612cd184034fdf567650f4003fee8",
- "notes": "STORY MODE BEGINS: mission 1 with films, voices, and Mike and Danny at your side. Deep colors are back, with eight looks in the settings (88 MB if you have the last update, 661 MB if not. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-63.pck"
+ "content": 64,
+ "size": 65534824,
+ "sha256": "bf7ebbc78bedf48c59793fc82d407c2d2e6d752c2ae81d8182d161ab6b2bf472",
+ "notes": "Mike and Danny have new, deeper voices, and Danny has a new face. Mission 1 of the story is in (63 MB if you have the last update, 662 MB if not. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-64.pck"
 }
