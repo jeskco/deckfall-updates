@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 61,
- "size": 86699948,
- "sha256": "43f08ed92339e24d5dd648f7460ffb26a21ba1f4249a3eca44cfd8b11c97f1cd",
- "notes": "Zombies hang on your moving car, gun upgrades at the workbench, and a marked monster to hunt every night (83 MB if you have the last update, 437 MB if not. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-61.pck"
+ "content": 62,
+ "size": 65311740,
+ "sha256": "c4bd5882a3ca6ab1e97e92f69dc2d98347f3e971c251056afab09d1ff4699ef1",
+ "notes": "The big one: new faces, voices that fit, nights at the fire, zombies who were someone, a body that changes, snow, a hurricane, army bases, new menus (281 MB if you have the last update, 635 MB if not. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-62.pck"
 }
