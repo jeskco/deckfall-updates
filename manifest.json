@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 64,
- "size": 65534824,
- "sha256": "bf7ebbc78bedf48c59793fc82d407c2d2e6d752c2ae81d8182d161ab6b2bf472",
- "notes": "Mike and Danny have new, deeper voices, and Danny has a new face. Mission 1 of the story is in (63 MB if you have the last update, 662 MB if not. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-64.pck"
+ "content": 65,
+ "size": 65594840,
+ "sha256": "afb8827d32cbbd605f258af7651f116ca049400b1572d970d20954436234f17a",
+ "notes": "Mission 2, Miss Hattie, goes on right where mission 1 ends. Mike and Danny lead the way now (65 MB if you have the last update, 664 MB if not. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-65.pck"
 }
