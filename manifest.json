@@ -1,8 +1,8 @@
 {
  "base": 48,
- "content": 62,
- "size": 65311740,
- "sha256": "c4bd5882a3ca6ab1e97e92f69dc2d98347f3e971c251056afab09d1ff4699ef1",
- "notes": "The big one: new faces, voices that fit, nights at the fire, zombies who were someone, a body that changes, snow, a hurricane, army bases, new menus (281 MB if you have the last update, 635 MB if not. Stay on Wi-Fi until the game starts.)",
- "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-62.pck"
+ "content": 63,
+ "size": 65533388,
+ "sha256": "6b07fc2b14e74ed55f1d7cfe407795411a5612cd184034fdf567650f4003fee8",
+ "notes": "STORY MODE BEGINS: mission 1 with films, voices, and Mike and Danny at your side. Deep colors are back, with eight looks in the settings (88 MB if you have the last update, 661 MB if not. Stay on Wi-Fi until the game starts.)",
+ "url": "https://raw.githubusercontent.com/jeskco/deckfall-updates/main/packs/update-48-63.pck"
 }
